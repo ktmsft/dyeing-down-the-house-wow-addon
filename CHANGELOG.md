@@ -2,6 +2,10 @@
 
 All notable changes to Dyeing Down The House are recorded here.
 
+## [2.0.3] — 2026-12-13
+
+Updated for patch 12.1.7. Nothing to do after updating.
+
 ## [2.0.2] — 2026-09-15
 
 A lighter build. Nothing to do after updating.
